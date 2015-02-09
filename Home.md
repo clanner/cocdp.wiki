@@ -1,0 +1,18 @@
+# Clash of clans documentation project
+
+* [[Protocol]]
+* [[Protocol Messages]]
+* [[Protocol Commands]]
+* [[Object Identifiers]]
+* [[Versions]]
+
+
+# links
+
+* androidgamehacks [forum thread](http://www.androidgamehacks.net/forums/showthread.php?tid=33923): "COC SSL DECRYPTION..WHO KNOWS??"
+   * note: coc does not use ssl.
+* androidgamehacks [forum thread](http://www.androidgamehacks.net/forums/showthread.php?tid=27679): "Clash of Clans [HACKING DISCUSSION/IDEAS]"
+* androidgamehacks [forum thread](http://www.androidgamehacks.net/forums/showthread.php?tid=33118): "clash of clans libg.so (functions renamed) ida database"
+* [cocdevforum](http://cocdevforum.ml/)
+
+
