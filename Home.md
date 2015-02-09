@@ -15,5 +15,6 @@
 * androidgamehacks [forum thread](http://www.androidgamehacks.net/forums/showthread.php?tid=27679): "Clash of Clans [HACKING DISCUSSION/IDEAS]"
 * androidgamehacks [forum thread](http://www.androidgamehacks.net/forums/showthread.php?tid=33118): "clash of clans libg.so (functions renamed) ida database"
 * [cocdevforum](http://cocdevforum.ml/)
+* [cube core](http://cube-core.cf/)
 
 
