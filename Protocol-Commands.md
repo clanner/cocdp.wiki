@@ -1,0 +1,76 @@
+# Protocol Commands
+
+These are the commands which can be sent using the EndClientTurn message.
+
+| id  | name |
+| --- | ---- |
+|   1 | [[JoinAlliance|Commands/JoinAlliance]] |
+|   2 | [[LeaveAlliance|Commands/LeaveAlliance]] |
+|   3 | [[ChangeAvatarName|Commands/ChangeAvatarName]] |
+|   4 | [[DonateAllianceUnit|Commands/DonateAllianceUnit]] |
+|   5 | [[AllianceUnitReceived|Commands/AllianceUnitReceived]] |
+|   6 | [[AllianceSettingsChanged|Commands/AllianceSettingsChanged]] |
+|   7 | [[DiamondsAdded|Commands/DiamondsAdded]] |
+|   8 | [[ChangeAllianceRole|Commands/ChangeAllianceRole]] |
+| 500 | [[BuyBuilding|Commands/BuyBuilding]] |
+| 501 | [[MoveBuilding|Commands/MoveBuilding]] |
+| 502 | [[UpgradeBuilding|Commands/UpgradeBuilding]] |
+| 503 | [[SellBuilding|Commands/SellBuilding]] |
+| 504 | [[SpeedUpConstruction|Commands/SpeedUpConstruction]] |
+| 505 | [[CancelConstruction|Commands/CancelConstruction]] |
+| 506 | [[CollectResources|Commands/CollectResources]] |
+| 507 | [[ClearObstacle|Commands/ClearObstacle]] |
+| 508 | [[TrainUnit|Commands/TrainUnit]] |
+| 509 | [[CancelUnitProduction|Commands/CancelUnitProduction]] |
+| 510 | [[BuyTrap|Commands/BuyTrap]] |
+| 511 | [[RequestAllianceUnits|Commands/RequestAllianceUnits]] |
+| 512 | [[BuyDeco|Commands/BuyDeco]] |
+| 513 | [[SpeedUpTraining|Commands/SpeedUpTraining]] |
+| 514 | [[SpeedUpClearing|Commands/SpeedUpClearing]] |
+| 515 | [[CancelUpgradeUnit|Commands/CancelUpgradeUnit]] |
+| 516 | [[UpgradeUnit|Commands/UpgradeUnit]] |
+| 517 | [[SpeedUpUpgradeUnit|Commands/SpeedUpUpgradeUnit]] |
+| 518 | [[BuyResources|Commands/BuyResources]] |
+| 519 | [[MissionProgress|Commands/MissionProgress]] |
+| 520 | [[UnlockBuilding|Commands/UnlockBuilding]] |
+| 521 | [[FreeWorker|Commands/FreeWorker]] |
+| 522 | [[BuyShield|Commands/BuyShield]] |
+| 523 | [[ClaimAchievementReward|Commands/ClaimAchievementReward]] |
+| 524 | [[ToggleAttackMode|Commands/ToggleAttackMode]] |
+| 525 | [[LoadTurret|Commands/LoadTurret]] |
+| 526 | [[BoostBuilding|Commands/BoostBuilding]] |
+| 527 | [[UpgradeHero|Commands/UpgradeHero]] |
+| 528 | [[SpeedUpHeroUpgrade|Commands/SpeedUpHeroUpgrade]] |
+| 529 | [[ToggleHeroSleep|Commands/ToggleHeroSleep]] |
+| 530 | [[SpeedUpHeroHealth|Commands/SpeedUpHeroHealth]] |
+| 531 | [[CancelHeroUpgrade|Commands/CancelHeroUpgrade]] |
+| 532 | [[NewShopItemsSeen|Commands/NewShopItemsSeen]] |
+| 533 | [[MoveMultipleBuildings|Commands/MoveMultipleBuildings]] |
+| 534 | [[DisbandLeague|Commands/DisbandLeague]] |
+| 535 | [[ChangeLeague|Commands/ChangeLeague]] |
+| 536 | [[BuyFreeBuilding|Commands/BuyFreeBuilding]] |
+| 537 | [[SendAllianceMail|Commands/SendAllianceMail]] |
+| 538 | [[LeagueNotificationsSeen|Commands/LeagueNotificationsSeen]] |
+| 539 | [[NewsSeen|Commands/NewsSeen]] |
+| 540 | [[TroopRequestMessage|Commands/TroopRequestMessage]] |
+| 541 | [[SpeedUpTroopRequest|Commands/SpeedUpTroopRequest]] |
+| 542 | [[ShareReplay|Commands/ShareReplay]] |
+| 543 | [[ElderKick|Commands/ElderKick]] |
+| 544 | [[EditModeShown|Commands/EditModeShown]] |
+| 545 | [[RestoreTraps|Commands/RestoreTraps]] |
+| 546 | [[unknown_546|Commands/unknown_546]] |
+| 548 | [[unknown_548|Commands/unknown_548]] |
+| 549 | [[UpgradeMultipleBuildings|Commands/UpgradeMultipleBuildings]] |
+| 552 | [[unknown_552|Commands/unknown_552]] |
+| 568 | [[unknown_568|Commands/unknown_568]] |
+| 600 | [[PlaceAttacker|Commands/PlaceAttacker]] |
+| 601 | [[PlaceAlliancePortal|Commands/PlaceAlliancePortal]] |
+| 602 | [[EndAttackPreparation|Commands/EndAttackPreparation]] |
+| 603 | [[EndCombat|Commands/EndCombat]] |
+| 604 | [[CastSpell|Commands/CastSpell]] |
+| 605 | [[PlaceHero|Commands/PlaceHero]] |
+| 700 | [[Matchmaking|Commands/Matchmaking]] |
+| 701 | [[CommandFailed|Commands/CommandFailed]] |
+| 1000 | [[Debug|Commands/Debug]] |
+
+
