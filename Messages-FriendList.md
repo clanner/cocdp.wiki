@@ -20,6 +20,7 @@ Each friend has this structure:
 | bool | hasclan
 
 optional clan info:
+
 | type | description
 | ---- | -----------
 | qword | clanid
