@@ -8,7 +8,9 @@
 | qword | userid
 | bool |  hasclan
 
-## optional:
+### optional:
+| type | description
+| ---- | -----------
 | qword | clanid
 | string | clanname
 | dword | 
