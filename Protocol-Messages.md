@@ -1,8 +1,29 @@
 # Protocol Messages
 
-These are the messages used by the ClashOfClans protocol.
+Below is a list of all the message id's used in the ClashOfClans protocol.
+Id's below 20000 are from client to server, above from server to client.
 
-id's below 20000 are from client to server, above from server to client.
+Messages are composed of several basic components:
+
+### dword
+* a 32 bit big endian integer
+
+### string
+* a dword followed by a sequence of utf-8 encoded characters
+a string can have 3 states:
+  * empty ( 0 bytes )
+  * non-empty
+  * undefined  ( length==0xFFFFFFFF )
+
+### bool
+* one byte
+* multiple consecutive bools can be encoded in 1 byte
+
+### qword
+* a 64 bit big endian integer, mostly used for userid's
+
+
+## Message List
 
 | id  | [[name|Messages/name]] |
 | --- | ---- |
