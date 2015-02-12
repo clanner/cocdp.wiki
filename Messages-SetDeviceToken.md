@@ -1,4 +1,4 @@
 
-| type | desc
-| ---- | ----
+| type | description
+| ---- | -----------
 | string | the token
