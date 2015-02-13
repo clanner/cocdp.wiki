@@ -27,9 +27,10 @@ ffffffff           -- facebookid
 00000000 00000000 00000000 00000000 00000000 00000000 00000000 01
 000000dc 6cf5eb48 00000000 00000000 00000000 00
 
-00000002   -- resource list
+00000002   -- resource cap list
     002dc6c1 000002ee    -- amount of gold   0x2dc6c1 = 3000001 = index into resources.csv
     002dc6c2 000002ee    -- amount of elixer
+00000000   -- resource list
 00000000   -- unit list
 00000000   -- spell list
 00000000   -- unit upgrade list
