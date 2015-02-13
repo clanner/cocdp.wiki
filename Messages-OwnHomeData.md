@@ -129,9 +129,11 @@ the json data looks like this: ( this contains the layout of your village )
 ```
 Levels start counting at 0.
 An alliance unit list item looks like this.
+
 | type | description
 | ---- | ----
 | dword | troop id
 | dword | number of units
 | dword | level of unit
+
 There is an item for every possible combination of troop and level.
