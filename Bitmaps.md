@@ -1,3 +1,6 @@
+Linking to images uploaded on imageshack. lowres images directly on this page, hires versions only via link.
+
+
 
 ![buildings_lowres-0](http://imageshack.com/a/img905/2307/kLVGnk.png) [buildings-0](http://imageshack.com/a/img910/7935/eVnH3d.png)
 
