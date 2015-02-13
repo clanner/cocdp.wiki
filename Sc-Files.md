@@ -41,8 +41,11 @@ record types:
 ### bitmaps
 
 Start with 5 byte here: pixeltype, width, height.
-For bitmaps, pixeltype 0 is 32 bits type 2 is 16 bits.
-I still have to find the correct bit to color mapping.
+For bitmaps, 
+ * type 0 is 32 bits R,G,B,A
+ * type 2 is 16 bits.  5bit R, 6bit G, 5bit B
+ * type 4 is 16 bits, 4bit each for R,G,B,A
+
 
 ### type-12
 
