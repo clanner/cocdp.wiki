@@ -127,7 +127,10 @@ the json data looks like this: ( this contains the layout of your village )
     "traps": []
 }
 ```
-Levels start counting at 0.
+## Lists
+Levels start counting at 0. Every list begins with an dword with the number of items.
+
+### Alliance Units List Item
 An alliance unit list item looks like this.
 
 | type | description
