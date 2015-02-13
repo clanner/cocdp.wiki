@@ -5,7 +5,7 @@
 * [[Protocol Commands]]
 * [[Object Identifiers]]
 * [[Csv Files]]
-* [[Sc Files]]
+* [[Sc Files]],  and all the [[Bitmaps]]
 * [[Versions]]
 
 
