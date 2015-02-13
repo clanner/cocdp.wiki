@@ -1,4 +1,7 @@
-The game rules are encoded in .csv files. These files are ```lzma``` compressed, with a slightly modified header:
+The game rules are encoded in .csv files. 
+You can browse the decompressed files [here](../../tree/master/assets/logic) and [here](../../tree/master/assets/csv)
+
+These files are ```lzma``` compressed, with a slightly modified header:
 
 You should add 4 0x00  bytes at offset 9 in the file.
 So for example buildings.csv looks like this:
