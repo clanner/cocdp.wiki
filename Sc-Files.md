@@ -36,7 +36,7 @@ record types:
 | 0B | 6 dword records
 | 0c | contains several strings
 | 12 | contains sub records
-| 11 | ?
+| 11 | only in type-12 records
 
 ### bitmaps
 
