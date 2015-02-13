@@ -40,3 +40,9 @@ record types:
 
 For bitmaps, pixeltype 0 is 32 bits type 2 is 16 bits.
 I still have to find the correct bit->color mapping.
+
+some examples:
+
+* http://img42.com/collection/1xmrs
+* http://postimg.org/gallery/20uir63d8/f3c67d82/
+* http://pasteboard.co/15INdnrD.png
