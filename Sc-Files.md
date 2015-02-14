@@ -6,7 +6,7 @@ All values are stored in little-endian format ( so _not_ like the network protoc
 
 | offset | type | description
 | ------ | ---- | -----------
-|  +00   | hword | nr type 0x12 entries
+|  +00   | hword | nr type 0x12 entries  - polygon groups
 |  +02   | hword | nr type 0x0c entries
 |  +04   | hword | nr type 0x01 entries
 |  +06   | hword | nr type 0x07+0x0F entries
@@ -35,8 +35,8 @@ record types:
 | 09 | 7 byte records
 | 0B | 6 dword records
 | 0c | contains several strings
-| 12 | contains sub records
-| 11 | only in type-12 records
+| 12 | contains polygon records
+| 11 | define polygon
 
 ### bitmaps
 
