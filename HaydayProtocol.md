@@ -10,10 +10,10 @@ Some hayday messages:
 | id | name | contents
 | -- | ---- | ----
 | 10122 | ClientHello | empty
-| 20122 | ServerHello | string:nonce, string:version
-| 10101 | Login | ...
-| 20104 | LoginOk | ...
+| 20122 | ServerHello | `string:nonce, string:version`
+| 10101 | Login | ?
+| 20104 | LoginOk | ?
 | 14101 | ? |
-| 24101 | OwnHomeData | ...
+| 24101 | OwnHomeData | ?
 | 14118 | ? |
 | 20109 | ? |
