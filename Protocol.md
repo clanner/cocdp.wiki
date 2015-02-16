@@ -14,6 +14,7 @@
 * The client initializes 2 rc4 streams, with key: `basekey`+"nonce"
     * len(<basekey>+"nonce") bytes are skipped initially.
     * One stream for client->server, and one stream for server->client communication.
+    * the `basekey` is: `fhsd6f86f67rt8fw78fw789we78r9789wer6re`
 * The client connects to port 9339 ( or  843, 1863, 3724, 30000 ) of the server gamea.clashofclans.com
     * note: the server seems to be hosted in the amazon cloud.
 
