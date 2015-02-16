@@ -8,7 +8,7 @@ Hayday is another game by supercell, and uses a predecessor of the ClashOfClans 
 Some hayday messages:
 
 | id | name | contents
-| -- | ---- | ----
+| --- | ---- | ----
 | 10122 | ClientHello | empty
 | 20122 | ServerHello | `string:nonce, string:version`
 | 10101 | Login | ?
