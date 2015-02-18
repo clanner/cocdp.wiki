@@ -15,7 +15,7 @@ calculated by `LogicGameObjectManager::getChecksum`
 
  * the total number of objects in your game ( buildings, characters, projectiles, obstacles, traps, allianceportals, deco's, spells )
  * then for each building some checksum: `LogicBuilding::getChecksum`
-      * sum of LogicComponent::getChecksum  for component 5 and 6
+      * sum of LogicComponent::getChecksum  for component 5(ResourceProduction) and 6(ResourceStorage)
 
 ## commands
 
