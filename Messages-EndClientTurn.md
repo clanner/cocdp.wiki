@@ -10,6 +10,12 @@ followed by a list of commands.
 Note: the checksum must be correct for the command list to be executed.
   * I have not completely figured it out, it seems to be the byte or dword sum of most of the current, and historic game state.
   
+## the checksum
+calculated by `LogicGameObjectManager::getChecksum`
+
+ * the total number of objects in your game ( buildings, characters, projectiles, obstacles, traps, allianceportals, deco's, spells )
+ * then for each building some checksum: `LogicBuilding::getChecksum`
+      * sum of LogicComponent::getChecksum  for component 5 and 6
 
 ## commands
 
