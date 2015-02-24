@@ -12,7 +12,10 @@ Note: the checksum must be correct for the command list to be executed.
   
 ## the checksum
 calculated by `LogicGameObjectManager::getChecksum`
-
+ * homeavatar.getChecksum
+ * visitoravatar.getChecksum
+    * score + exppoints+explevel + diamonds + freediamonds
+    * global ids of resources + units + spells + allianceunits + unitupgrades + spellupgrades + ?
  * the total number of objects in your game ( buildings, characters, projectiles, obstacles, traps, allianceportals, deco's, spells )
  * then for each building some checksum: `LogicBuilding::getChecksum`
     * sum of LogicComponent::getChecksum  for component 5(ResourceProduction) and 6(ResourceStorage)
