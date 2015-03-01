@@ -8,6 +8,7 @@
 * [[Sc Files]],  and all the [[Bitmaps]]
 * [[Versions]]
 * The protocol is quite similar to that of [[Hayday|HaydayProtocol]]
+* [[Servers]]  - list of clash of clans servers
 
 # links
 
