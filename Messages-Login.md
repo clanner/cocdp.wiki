@@ -1,7 +1,7 @@
 # Login
 
-| tyoe | description
-| ---- | -----------
+| tyoe | description | comments
+| ---- | ----------- | ----
 | qword | userid
 | string | usertoken  |  this is basically your password
 | dword | major version
