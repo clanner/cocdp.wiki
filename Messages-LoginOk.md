@@ -1,7 +1,7 @@
 # LoginOk
 
-| type  | description
-| ----- | -----
+| type  | description | comments
+| ----- | ----- | ----
 | qword | userid0
 | qword | userid1
 | string | usertoken
