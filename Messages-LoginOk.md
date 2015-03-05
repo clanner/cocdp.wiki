@@ -2,23 +2,22 @@
 
 | type  | description
 | ----- | -----
-| dword | uid0
-| dword | uid1
-| dword | uid0
-| dword | uid1
-| string | uid2
+| qword | userid0
+| qword | userid1
+| string | usertoken
 | string | facebookid
 | string | gamecenterid
 | dword | version.major
 | dword | version.minor
 | dword | version.revision
-| string | "prod"
+| string | "prod" or "stage"
 | dword | nr of logins
 | dword | nr of seconds played
 | dword |
-| string | always: "297484437009394"
+| string | facebook app id  | "297484437009394"
 | string | date last played
 | string | date joined
 | dword |
 | dword |
+| string | country  | since 7.x
 
