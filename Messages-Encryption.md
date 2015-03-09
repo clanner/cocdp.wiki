@@ -1,12 +1,6 @@
 # Encryption
 
-| type | description
-| ---- | -------
+| type | description | comments
+| ---- | ----------- | ----
 | string | serverrandom
-
-in version 7.x a dword with value 1 is appended
-
-| type | description
-| ---- | -------
-| string | serverrandom
-| dword | value 1
+| dword | value 1  | since 7.x
