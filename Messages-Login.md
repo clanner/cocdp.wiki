@@ -1,6 +1,6 @@
 # Login
 
-| tyoe | description | comments
+| type | description | comments
 | ---- | ----------- | ----
 | qword | userid
 | string | usertoken  |  this is basically your password
