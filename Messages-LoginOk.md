@@ -18,6 +18,6 @@
 | string | date last played
 | string | date joined
 | dword |
-| dword |
+| string |
 | string | country  | since 7.x
 
