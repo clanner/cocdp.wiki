@@ -18,6 +18,6 @@
 | string | date last played
 | string | date joined
 | dword |
-| string |
+| string | googleplusid
 | string | country  | since 7.x
 
