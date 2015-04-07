@@ -7,7 +7,7 @@
 * [[Csv Files]]
 * [[Sc Files]],  and all the [[Bitmaps]]
 * [[Versions]]
-* The protocol is quite similar to that of [[Hayday|HaydayProtocol]]
+* The protocol is quite similar to that of [[Hayday|HaydayProtocol]] and BoomBeach
 * [[Servers]]  - list of clash of clans servers
 
 # links
