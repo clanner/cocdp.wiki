@@ -9,6 +9,7 @@
 * [[Versions]]
 * The protocol is quite similar to that of [[Hayday|HaydayProtocol]] and BoomBeach
 * [[Servers]]  - list of clash of clans servers
+* [[Configuration]] - how are your user credentials stored
 
 # links
 
