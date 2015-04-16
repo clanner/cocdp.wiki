@@ -9,7 +9,9 @@ ffffffff
 0003f47f            -- remaining shield time
 000004b0 0000003c
 01
-00000255 92080000 789c8d55cb8edb20...   compressed json data
+00000255            -- length of compressed json data
+92080000            -- checksum? 
+789c8d55cb8edb20... -- zlib compressed json data
 
 00000000
 00000037 005ff952   -- userid
