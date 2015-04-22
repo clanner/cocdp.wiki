@@ -41,8 +41,8 @@ ffffffff           -- facebookid
 00000000   -- hero health list
 00000000   -- hero state list
 00000000   -- alliance unit
-00000000   -- ?   dword30
-00000000   -- ?   dword34
+00000000   -- tutorial progress
+00000000   -- achievements
 00000000   -- achievement progress
 00000000   -- npc map proress
 00000000   -- npc looted gold
