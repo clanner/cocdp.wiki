@@ -44,7 +44,7 @@ ffffffff           -- facebookid
 00000000   -- tutorial progress
 00000000   -- achievements
 00000000   -- achievement progress
-00000000   -- npc map proress
+00000000   -- npc map progress
 00000000   -- npc looted gold
 00000000   -- npc looted elixir
 00000000
